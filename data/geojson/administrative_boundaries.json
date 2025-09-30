@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "admin_001",
+        "name": "Seattle Metropolitan Area",
+        "type": "metropolitan_area",
+        "population": 4018762,
+        "area_km2": 5872.3,
+        "established": "1962-01-01",
+        "classification": "urban"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.7, 47.1],
+          [-121.5, 47.1],
+          [-121.5, 47.8],
+          [-122.7, 47.8],
+          [-122.7, 47.1]
+        ]]
+      }
+    },
+    {
+      "type": "Feature", 
+      "properties": {
+        "id": "admin_002",
+        "name": "King County",
+        "type": "county",
+        "population": 2269675,
+        "area_km2": 5625.7,
+        "established": "1852-12-22",
+        "classification": "mixed"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.8, 47.0],
+          [-121.0, 47.0],
+          [-121.0, 47.9],
+          [-122.8, 47.9],
+          [-122.8, 47.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "admin_003", 
+        "name": "San Francisco Bay Area",
+        "type": "metropolitan_area",
+        "population": 7753000,
+        "area_km2": 18040.0,
+        "established": "1970-01-01",
+        "classification": "urban"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-123.2, 36.8],
+          [-121.2, 36.8],
+          [-121.2, 38.5],
+          [-123.2, 38.5],
+          [-123.2, 36.8]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "admin_004",
+        "name": "Alameda County",
+        "type": "county", 
+        "population": 1685886,
+        "area_km2": 2127.0,
+        "established": "1853-03-25",
+        "classification": "urban"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.5, 37.4],
+          [-121.4, 37.4],
+          [-121.4, 37.9],
+          [-122.5, 37.9],
+          [-122.5, 37.4]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "admin_005",
+        "name": "Yellowstone National Park",
+        "type": "national_park",
+        "population": 0,
+        "area_km2": 8991.0,
+        "established": "1872-03-01",
+        "classification": "protected"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-111.2, 44.1],
+          [-109.8, 44.1],
+          [-109.8, 45.1],
+          [-111.2, 45.1],
+          [-111.2, 44.1]
+        ]]
+      }
+    }
+  ]
+}

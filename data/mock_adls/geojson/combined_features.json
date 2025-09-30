@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "seattle_downtown",
+        "name": "Seattle Downtown",
+        "type": "business_district",
+        "population": 85000,
+        "classification": "urban"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.35, 47.59],
+          [-122.31, 47.59],
+          [-122.31, 47.62],
+          [-122.35, 47.62],
+          [-122.35, 47.59]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "space_needle",
+        "name": "Space Needle",
+        "type": "landmark",
+        "height_ft": 605,
+        "built": "1962"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3493, 47.6205]
+      }
+    }
+  ]
+}

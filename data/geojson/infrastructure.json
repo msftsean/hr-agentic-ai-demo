@@ -1,0 +1,146 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "infra_001",
+        "name": "Interstate 5 - Seattle Section",
+        "type": "highway",
+        "road_class": "interstate",
+        "lanes": 6,
+        "speed_limit_mph": 70,
+        "length_km": 45.2,
+        "surface": "asphalt",
+        "last_maintenance": "2023-08-15"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-122.3321, 47.6062],
+          [-122.3298, 47.6205],
+          [-122.3275, 47.6348],
+          [-122.3252, 47.6491],
+          [-122.3229, 47.6634]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "infra_002",
+        "name": "Seattle-Tacoma International Airport",
+        "type": "airport",
+        "airport_code": "SEA",
+        "runways": 3,
+        "terminal_count": 4,
+        "annual_passengers": 51800000,
+        "elevation_ft": 433,
+        "operational_status": "active"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.32, 47.43],
+          [-122.28, 47.43],
+          [-122.28, 47.47],
+          [-122.32, 47.47],
+          [-122.32, 47.43]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "infra_003",
+        "name": "University of Washington",
+        "type": "university",
+        "student_count": 47400,
+        "faculty_count": 4500,
+        "campus_area_acres": 703,
+        "founded": "1861-11-04",
+        "classification": "public_research"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.32, 47.65],
+          [-122.30, 47.65],
+          [-122.30, 47.67],
+          [-122.32, 47.67],
+          [-122.32, 47.65]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "infra_004",
+        "name": "Golden Gate Bridge",
+        "type": "bridge",
+        "bridge_type": "suspension",
+        "length_m": 2737,
+        "width_m": 27,
+        "clearance_m": 67,
+        "opened": "1937-05-27",
+        "daily_traffic": 112000
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-122.4783, 37.8199],
+          [-122.4776, 37.8202],
+          [-122.4769, 37.8205]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "infra_005",
+        "name": "Port of Seattle",
+        "type": "port",
+        "port_type": "seaport",
+        "annual_cargo_tons": 3600000,
+        "berths": 25,
+        "area_acres": 1200,
+        "established": "1911-09-05",
+        "operational_status": "active"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.37, 47.59],
+          [-122.33, 47.59],
+          [-122.33, 47.62],
+          [-122.37, 47.62],
+          [-122.37, 47.59]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "infra_006",
+        "name": "Microsoft Campus - Redmond",
+        "type": "corporate_campus",
+        "company": "Microsoft Corporation",
+        "employee_capacity": 50000,
+        "buildings": 125,
+        "area_acres": 500,
+        "established": "1986-02-26",
+        "classification": "technology"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.14, 47.63],
+          [-122.11, 47.63],
+          [-122.11, 47.66],
+          [-122.14, 47.66],
+          [-122.14, 47.63]
+        ]]
+      }
+    }
+  ]
+}
